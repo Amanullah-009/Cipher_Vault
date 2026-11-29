@@ -1,0 +1,8 @@
+/build/
+/.vs/
+/.vscode/ipch/
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
